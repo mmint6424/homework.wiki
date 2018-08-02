@@ -11,3 +11,6 @@
 [Hw4](http://rll.berkeley.edu/deeprlcourse/f17docs/hw4.pdf)
 
 [Videos](https://www.youtube.com/playlist?list=PLkFD6_40KJIznC9CDbVTjAF2oyt8_VAe3)
+
+Resource
+http://rail.eecs.berkeley.edu/deeprlcourse/
